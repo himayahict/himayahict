@@ -1,128 +1,183 @@
+<h1 align="center">
+  👋 Hi, I'm <b>Himaya Imbulana</b>
+</h1>
+
+<h3 align="center">
+  Full-Stack Developer • UI/UX Designer • AI Enthusiast
+</h3>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1a1b27&height=200&section=header&text=Himaya%20Imbulana&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineering%20Undergraduate&descAlignY=57" width="100%" alt="Himaya Imbulana, Software Engineering Undergraduate"/>
+  <a href="https://github.com/himayahict">
+    <img src="https://komarev.com/ghpvc/?username=himayahict&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
 </p>
- 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=0E75B6&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;UI%2FUX+Designer;AI+Integration+Enthusiast;Web+%2B+Mobile+Builder" alt="Full-Stack Developer, UI/UX Designer, AI Integration Enthusiast"/>
+  <a href="https://github.com/himayahict">
+    <img src="https://img.shields.io/github/followers/himayahict?label=Followers&style=flat&logo=github" alt="GitHub Followers" />
+  </a>
+  <a href="https://github.com/himayahict?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-Explore-blue?style=flat&logo=github" alt="Projects" />
+  </a>
 </p>
- 
-<p align="center">
-  <a href="https://linkedin.com/in/himaya-imbulana-039680303"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:himayaimbunala@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/himayahict?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
-</p>
- 
+
 ---
- 
-## 👨‍💻 About Me
- 
-I'm a Software Engineering undergraduate who builds **web and mobile applications** end to end, from UI design to APIs, databases and AI-powered features.
- 
-```ts
-const himaya = {
-  role: ["Full-Stack Developer", "UI/UX Designer"],
-  builds: ["Web apps", "Mobile apps", "REST APIs"],
-  interests: ["AI integration", "HealthTech", "Road safety"],
-  motto: "Always learning. Always building.",
-};
+
+## 🚀 About Me
+
+<img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="260px">
+
+I'm a **Full-Stack Developer** passionate about building modern, scalable, and user-friendly digital applications.
+
+I enjoy working across the entire development process — from designing interfaces and developing responsive front-end experiences to building secure back-end systems and integrating databases and AI-powered features.
+
+### 💡 What I Do
+
+* 💻 **Full-Stack Web Development**
+* 🎨 **UI/UX Design**
+* ⚛️ **Front-End Development**
+* 🖥️ **Back-End Development**
+* 🤖 **Artificial Intelligence Integration**
+* 🗄️ **Database Design & Management**
+* 🔌 **REST API Development**
+* 📱 **Responsive & User-Centered Applications**
+
+### 🌱 Currently
+
+I'm continuously improving my skills in **Full-Stack Development, Artificial Intelligence, UI/UX Design, and modern web technologies** by building practical projects and exploring new technologies.
+
+<br clear="right"/>
+
+---
+
+## 🛠️ Technologies & Tools
+
+### 💻 Programming Languages
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="45" height="45" alt="PHP"/>
+</p>
+
+### ⚛️ Front-End Development
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="45" height="45" alt="React"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="45" height="45" alt="Bootstrap"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="45" height="45" alt="Tailwind CSS"/>
+</p>
+
+### 🖥️ Back-End Development
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="50" height="50" alt="Node.js"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="50" height="50" alt="Express.js"/>
+</p>
+
+### 🗄️ Databases
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="50" height="50" alt="MongoDB"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="50" height="50" alt="MySQL"/>
+</p>
+
+### 🎨 Design & Development Tools
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="45" height="45" alt="Figma"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/>
+</p>
+
+---
+
+## 📌 What I'm Interested In
+
+```text
+Full-Stack Development     ████████████████████
+Artificial Intelligence    █████████████████
+UI/UX Design               ███████████████
+Front-End Development      ██████████████████
+Back-End Development       █████████████████
 ```
- 
+
+I'm particularly interested in building applications that combine **great user experiences, reliable back-end systems, and intelligent AI-powered features**.
+
 ---
- 
+
 ## 🌟 Featured Projects
- 
-### 🤖 MediAI: AI-Powered Healthcare Information Assistant
- 
-Helps users understand health information and stay organised around their care.
- 
-- 🩺 Health information support and appointment preparation
-- ⏰ Reminder management
-- 📁 Document organisation
-- 📔 Personal health journal
- 
-```mermaid
-flowchart LR
-    U([User]) --> FE[React + Tailwind CSS]
-    FE -->|REST API| BE[Node.js + Express]
-    BE --> DB[(MongoDB)]
-    BE --> AI[Gemini AI]
-```
- 
-> Provides health information only. It is not a substitute for professional medical advice.
- 
-<!-- Add links: [Repository](URL) · [Live Demo](URL) -->
- 
+
+### 🤖 MediAI — AI-Powered Healthcare Information Assistant
+
+A full-stack AI-powered web application designed to help users understand health information, prepare for appointments, manage reminders, organize documents, and maintain a personal health journal.
+
+**Tech:** React • Tailwind CSS • Node.js • Express.js • MongoDB • Gemini AI
+
 ---
- 
-### 🚗 RideBuddy: Smart Transportation & Safety App
- 
-A safety-focused mobile app with real-time location features.
- 
-- 📍 Real-time location with Google Maps
-- 🧭 GPS combined with PDR (Pedestrian Dead Reckoning)
-- 🤖 AI capabilities through the Gemini API
- 
-**Stack:** `Flutter` `Dart` `Supabase` `PostgreSQL` `Gemini API` `Google Maps`
- 
-<!-- Add links: [Repository](URL) · [Demo Video](URL) -->
- 
+
+### 🚗 RideBuddy
+
+A smart transportation and safety-focused mobile application built with Flutter, integrating real-time location features, GPS/PDR, Google Maps, Supabase, and AI capabilities.
+
+**Tech:** Flutter • Dart • Supabase • PostgreSQL • Gemini API • Google Maps
+
 ---
- 
-### 🏥 N-GEMS: Government Hospital EMR Concept
- 
-A conceptual Electronic Medical Record system for patient information and healthcare workflows.
- 
-- 🔐 Role-Based Access Control (RBAC)
-- 🗄️ Database design for patient records
-- 🎨 Workflow-focused UI/UX
- 
-<!-- Add links: [Repository](URL) · [Figma](URL) -->
- 
+
+### 🏥 N-GEMS
+
+A conceptual government hospital Electronic Medical Record system designed to manage patient information and healthcare workflows with role-based access control.
+
+**Tech:** Web Development • Database Systems • RBAC • UI/UX
+
 ---
- 
-## 🛠️ Tech Stack
- 
-| Area | Technologies |
-|---|---|
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,java,cpp,php,dart,html,css" alt="JavaScript, Java, C++, PHP, Dart, HTML, CSS"/> |
-| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,flutter" alt="React, Tailwind CSS, Bootstrap, Flutter"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express"/> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" alt="MongoDB, MySQL, PostgreSQL, Supabase"/> |
-| **Tools & Design** | <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code, Figma"/> |
- 
----
- 
-## 🌱 Currently Improving
- 
-- 🧱 Data Structures, Algorithms and System Design
-- 🧪 Unit and integration testing
-- ⚙️ CI/CD with GitHub Actions
-- 🐳 Docker and cloud deployment
- 
----
- 
-## 📊 GitHub Activity
- 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=himayahict&theme=tokyonight" width="100%" alt="GitHub profile summary"/>
+
+## 🤝 Connect With Me
+
+<p align="left">
+
+<a href="https://linkedin.com/in/himaya-imbulana-039680303">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:himayaimbunala@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://github.com/himayahict">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
 </p>
- 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=himayahict&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=himayahict&theme=tokyonight" height="170" alt="Repositories per language"/>
-</p>
- 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/himayahict/himayahict/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
-</p>
- 
+
 ---
- 
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <b>💬 Open to internships, collaborations and interesting project ideas.</b>
+  <img src="https://github-readme-stats.vercel.app/api?username=himayahict&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himayahict&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
 </p>
- 
+
+---
+
+## 🐍 Contribution Graph
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=himayahict&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+</p>
+
+---
+
+<h3 align="center">
+  💻 Building • Learning • Creating • Improving
+</h3>
+
+<p align="center">
+  <i>Always learning. Always building.</i>
 </p>
  
